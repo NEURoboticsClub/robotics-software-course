@@ -83,3 +83,12 @@ Most popular SLAM solutions are open source, and can be found on GitHub. Linked 
 1. [Multi-Variable Optimization (Second Derivative Test)](https://www.youtube.com/watch?v=_Ffcr98c7EE)
 1. [Gradient Descent 5 Minute Overview](https://www.youtube.com/watch?v=4F0_V_0OO2Q)
 1. [Simulated Annealing Explanation](https://www.youtube.com/watch?v=21EDdFVMz8I)
+
+## Week 6 Resources
+### Text
+1. [Kalman Filter Python Notebook Explanation](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python/blob/master/04-One-Dimensional-Kalman-Filters.ipynb)
+    - I would recommend starting at the beginning of the notebook and working up to 07 Kalman Filter Math
+
+### Videos
+1. [Kalman Filter 5 Minute Overview](https://www.youtube.com/watch?v=o_HW6GnLqvg)
+1. [Kalman Filter & Extended Kalman Filter (EKF)](https://www.youtube.com/watch?v=E-6paM_Iwfc)
